@@ -1,4 +1,4 @@
-# Welcome to the ros2_template_pkg wiki!
+# Welcome to ros2_template_pkg wiki!
 
 ## Running a node 
 
