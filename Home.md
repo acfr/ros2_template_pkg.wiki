@@ -1,5 +1,3 @@
-# Welcome to ros2_template_pkg wiki!
-
 ## Running a node 
 
 `ros2 run <package_name> <executable_name>`
