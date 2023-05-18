@@ -7,5 +7,7 @@ Checkout the following notes
 * [Docker](https://github.com/acfr/ros2_template_pkg/wiki/Docker)
 * [Documentation](https://github.com/acfr/ros2_template_pkg/wiki/Documentation)
 * [Style Guide](https://github.com/acfr/ros2_template_pkg/wiki/Style-Guide)
+* [Quality Guide]((https://github.com/acfr/ros2_template_pkg/wiki/Quality-Guide))
 * [Unit Testing](https://github.com/acfr/ros2_template_pkg/wiki/Unit-Testing)
+
 
